@@ -1,1 +1,1 @@
-# Crop-Disease-Detection
+Crop Disease Detection is a machine learning-based project that identifies plant diseases from leaf images. Using image processing and deep learning models like CNN, it analyzes spots and color changes to detect infections early. It helps farmers reduce crop loss, improve yield, and apply timely treatments for better agricultural productivity.
